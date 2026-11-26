@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> One star. Arrived cold, took forever, and the waiter, Monday itself, acted like serving me was a personal favour.
+> One star. The soup arrived cold, took forever, and the waiter, Monday itself, billed me for the weekend it just ruined.

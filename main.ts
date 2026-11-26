@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // Setup: the cold food and the slow waiter, who is Monday itself.
-const setup = "One star. Arrived cold, took forever, and the waiter, Monday itself,";
+const setup = "One star. The soup arrived cold, took forever, and the waiter, Monday itself,";
 // Punchline: the bill charges for the weekend just lost.
 const punch = "billed me for the weekend it just ruined.";
 const entry = `${setup} ${punch}`;
