@@ -1,11 +1,16 @@
 // One Star for Monday
-// Writes a one-star review of Monday as if it were a restaurant
-// to /output/entry.txt (MAKEFUN_OUTPUT_DIR overrides /output outside the grader).
+// A one-star review of Monday as if it were a restaurant,
+// written to /output/entry.txt (MAKEFUN_OUTPUT_DIR overrides /output outside the grader).
 // Gate: UTF-8 text of 1..180 characters, not only whitespace; at most 25 words.
+// The complaint is a real diner's: cold food, slow service, and a bill that
+// charges for the weekend Monday itself just took away.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const entry =
-  "One star. Arrived cold, took forever, and the waiter, Monday itself, acted like serving me was a personal favour.";
+// Setup: the cold food and the slow waiter, who is Monday itself.
+const setup = "One star. Arrived cold, took forever, and the waiter, Monday itself,";
+// Punchline: the bill charges for the weekend just lost.
+const punch = "charged extra for the weekend I just lost.";
+const entry = `${setup} ${punch}`;
 
 // Gate guard: single line, file content (entry + newline) within 1..180 chars,
 // and at most 25 words.
